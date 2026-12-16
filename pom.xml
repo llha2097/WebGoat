@@ -253,6 +253,12 @@
     </dependencies>
   </dependencyManagement>
   <dependencies>
+    <!-- SCA PR gate test (DO NOT MERGE): Log4Shell -->
+    <dependency>
+      <groupId>org.apache.logging.log4j</groupId>
+      <artifactId>log4j-core</artifactId>
+      <version>2.14.1</version>
+    </dependency>
     <dependency>
       <groupId>org.apache.commons</groupId>
       <artifactId>commons-exec</artifactId>
